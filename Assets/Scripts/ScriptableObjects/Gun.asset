@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f3816f8d5879314d8eda2ef19ab37b9, type: 3}
+  m_Name: Gun
+  m_EditorClassIdentifier: Assembly-CSharp::Weapon
+  Gun: {fileID: 1768645295666320487, guid: 43641f003cfe4bc44b588464a366db0b, type: 3}
+  Ammo: {fileID: 8439893657952729061, guid: d3b7e661d5df238468a28160f29ba137, type: 3}
